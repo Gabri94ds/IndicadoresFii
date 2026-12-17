@@ -1,0 +1,40 @@
+<mxfile host="65bd71144e">
+    <diagram id="DZr-X2e2fXNR7Yb2HeO3" name="Page-1">
+        <mxGraphModel dx="732" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="290" width="680" x="30" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-7" edge="1" parent="1" source="okbc_GF04yJJrfj1pYDT-2" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="okbc_GF04yJJrfj1pYDT-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="Documentos&lt;div&gt;CVM - Excel&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-10" edge="1" parent="1" source="okbc_GF04yJJrfj1pYDT-5" style="edgeStyle=none;html=1;" target="okbc_GF04yJJrfj1pYDT-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="Tratamento Python" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-12" edge="1" parent="1" source="okbc_GF04yJJrfj1pYDT-9" style="edgeStyle=none;html=1;" target="okbc_GF04yJJrfj1pYDT-11">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="Supabase" vertex="1">
+                    <mxGeometry height="60" width="120" x="470" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-14" edge="1" parent="1" source="okbc_GF04yJJrfj1pYDT-11" style="edgeStyle=none;html=1;" target="okbc_GF04yJJrfj1pYDT-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="Modelo PBI Desktop" vertex="1">
+                    <mxGeometry height="60" width="120" x="470" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbc_GF04yJJrfj1pYDT-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="Visualização&lt;div&gt;PBI Service&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="270" y="310" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

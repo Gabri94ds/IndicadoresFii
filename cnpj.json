@@ -1,0 +1,23 @@
+[
+{
+        "ticker": "XPML11",
+        "cnpj": "28.757.546/0001-00",
+        "segmento": "Shopping"
+    },
+    {
+        "ticker": "HGBS11",
+        "cnpj": "08.431.747/0001-06",
+        "segmento": "Shopping"
+    },
+    {
+        "ticker": "HSML11",
+        "cnpj": "32.892.018/0001-31",
+        "segmento": "Shopping"
+    },
+    {
+        "ticker": "VISC11",
+        "cnpj": "17.554.274/0001-25",
+        "segmento": "Shopping"
+    }
+
+]

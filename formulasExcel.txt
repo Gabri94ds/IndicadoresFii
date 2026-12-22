@@ -1,7 +1,0 @@
-#Tabela Complemento
-
-="('" & A2 & "', '" & B2 & "', " & C2 & ", " & SUBSTITUIR(D2;",";".") & ", " & SUBSTITUIR(E2;",";".") & ", " & SUBSTITUIR(F2;",";".") & ", " & G2 & "),"
-
-#Tabela Preco
-
-="('" & A2 & "','" & B2 & "'," & SUBSTITUIR(C2;",";".") & ",'" & D2 & "'," & SUBSTITUIR(E2;",";".") & "),"

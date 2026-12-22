@@ -18,6 +18,11 @@
         "ticker": "VISC11",
         "cnpj": "17.554.274/0001-25",
         "segmento": "Shopping"
+    },
+    {
+        "ticker": "ABCP11",
+        "cnpj": "01.201.140/0001-90",
+        "segmento": "Shopping"
     }
 
 ]

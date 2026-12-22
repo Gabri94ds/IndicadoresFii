@@ -18,6 +18,11 @@
         "ticker": "VISC11",
         "cnpj": "17.554.274/0001-25",
         "segmento": "Shopping"
+    },
+    {
+        "ticker": "TRXF11",
+        "cnpj": "28.548.288/0001-52",
+        "segmento": "Hibrido"
     }
 
 ]

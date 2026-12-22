@@ -20,6 +20,12 @@
         "segmento": "Shopping"
     },
     {
+        "ticker": "TRXF11",
+        "cnpj": "28.548.288/0001-52",
+        "segmento": "Hibrido"
+    }
+
+]
         "ticker": "ABCP11",
         "cnpj": "01.201.140/0001-90",
         "segmento": "Shopping"
